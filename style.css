@@ -1,0 +1,243 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #f1f2f3;
+  color: #292d32;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  min-width: 1100px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.topbar {
+  height: 64px;
+  background: #111923;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.16);
+}
+.topbar-inner {
+  width: 1180px;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  color: #f5f6f7;
+  font-size: 22px;
+  font-weight: 600;
+  padding-left: 42px;
+}
+.top-links {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: 42px;
+  padding-right: 35px;
+}
+.top-links a {
+  color: #aeb4bc;
+  font-size: 12px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  border-bottom: 3px solid transparent;
+}
+.top-links a:hover,
+.top-links a.active {
+  color: #fff;
+  border-bottom-color: #697d91;
+}
+.layout {
+  width: 1180px;
+  margin: 20px auto 60px;
+  display: grid;
+  grid-template-columns: 190px 590px 300px;
+  column-gap: 20px;
+  align-items: start;
+}
+.left-sidebar {
+  padding-top: 4px;
+}
+.side-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.side-menu a {
+  display: flex;
+  align-items: center;
+  height: 31px;
+  padding: 0 12px;
+  border-radius: 4px;
+  color: #555b62;
+  font-size: 13px;
+}
+.side-menu a:hover,
+.side-menu a.selected {
+  background: #e8eaec;
+  color: #222831;
+}
+.side-menu img {
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+  margin-right: 14px;
+}
+.feed {
+  width: 590px;
+}
+.post {
+  background: #fff;
+  border: 1px solid #e3e5e7;
+  border-radius: 3px;
+  margin-bottom: 22px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.post-header {
+  height: 62px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 13px;
+}
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.post-header h2 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  color: #272c32;
+}
+.time {
+  display: block;
+  color: #a0a4a8;
+  font-size: 11px;
+  margin-top: 1px;
+}
+.post-image {
+  display: block;
+  width: 100%;
+  height: 226px;
+  object-fit: cover;
+}
+.post-content {
+  padding: 10px 13px 7px;
+  color: #44494e;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.post-content p {
+  margin-bottom: 15px;
+}
+.post-content p:last-child {
+  margin-bottom: 8px;
+}
+.post-actions {
+  height: 39px;
+  border-top: 1px solid #edf0f1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 13px;
+  color: #9aa0a5;
+  font-size: 11px;
+}
+.post-actions span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.post-actions img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+.text-post .post-content {
+  padding-top: 4px;
+}
+.image-post .post-image {
+  height: 250px;
+}
+.right-sidebar {
+  width: 300px;
+}
+.small-post {
+  background: #fff;
+  border: 1px solid #e3e5e7;
+  border-radius: 3px;
+  padding-bottom: 12px;
+  margin-bottom: 22px;
+}
+.small-post .post-header {
+  height: 62px;
+}
+.small-post p {
+  padding: 2px 13px 0;
+  color: #555b61;
+  font-size: 12px;
+  line-height: 1.55;
+}
+.suggestions h3 {
+  font-size: 14px;
+  font-weight: 600;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #aeb3b7;
+  margin-bottom: 12px;
+}
+.suggestion {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  min-height: 60px;
+}
+.placeholder {
+  width: 65px;
+  height: 60px;
+  background: #d5d7d8;
+  flex: 0 0 65px;
+}
+.suggestion-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 1px;
+  gap: 4px;
+  font-size: 12px;
+}
+.suggestion-info strong {
+  font-size: 13px;
+}
+.suggestion-info span {
+  color: #6e747a;
+}
+.suggestion-info a {
+  color: #2879b8;
+  font-size: 11px;
+  margin-top: 3px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.suggestion-info a img {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+}
+@media (max-width: 1199px) {
+  .topbar-inner,
+  .layout {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
